@@ -126,26 +126,25 @@ def e(texte):
 
 
 def carte_accueil(a):
-    return f"""  <a href="{a['url']}" style="{CARTE};" {SURVOL}>
-    <img alt="{e(a['alt'])}" src="{e(a['image'])}" width="800" height="160" loading="lazy" class="actu-img-tone" style="width:100%;height:160px;object-fit:cover;display:block;">
-    <div style="padding:1.25rem;">
-      <div style="font-size:9px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem;">{e(a['rubrique'])}</div>
-      <h3 style="font-family:var(--serif);font-size:1rem;font-weight:400;margin:0 0 .5rem;line-height:1.35;">{e(a['titre'])}</h3>
-      <div style="font-size:11px;color:var(--mid);line-height:1.6;">{e(a['resume'])}</div>
-      <div style="font-size:10px;color:var(--gold);margin-top:.75rem;font-weight:500;">Lire l'article →</div>
-    </div>
+    return f"""  <a class="actu-item" href="{a['url']}">
+    <div class="actu-meta">{e(a['rubrique'])}</div>
+    <h3 class="actu-titre">{e(a['titre'])}</h3>
+    <p class="actu-resume">{e(a['resume'])}</p>
+    <span class="actu-lire">Lire l'article →</span>
   </a>"""
 
 
 def carte_liste(a):
     lecture = f" · {a['lecture']} min de lecture" if a["lecture"] else ""
-    return f"""<a class="news-card" href="{a['url']}" style="{CARTE}" {SURVOL}>
-<img src="{e(a['image'])}" alt="{e(a['alt'])}" class="actu-img-tone" style="width:100%;height:180px;object-fit:cover;display:block" width="900" height="180" loading="lazy">
-<div style="padding:1.25rem">
-<div style="font-size:9px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem">{e(a['rubrique'])}</div>
-<div style="font-family:var(--serif);font-size:1.1rem;font-weight:400;margin-bottom:.6rem;line-height:1.3">{e(a['titre'])}</div>
-<div style="font-size:12px;color:var(--mid);line-height:1.6;margin-bottom:.75rem">{e(a['resume'])}</div>
-<div style="font-size:11px;color:var(--mid2)"><time datetime="{a['publie']}">{date_fr(a['publie'])}</time>{lecture}</div>
+    return f"""<a class="news-card actu-row" href="{a['url']}">
+<div class="actu-row-meta">
+<div class="actu-meta">{e(a['rubrique'])}</div>
+<div class="actu-date"><time datetime="{a['publie']}">{date_fr(a['publie'])}</time>{lecture}</div>
+</div>
+<div class="actu-row-body">
+<div class="actu-titre">{e(a['titre'])}</div>
+<p class="actu-resume">{e(a['resume'])}</p>
+<span class="actu-lire">Lire l'article →</span>
 </div>
 </a>"""
 

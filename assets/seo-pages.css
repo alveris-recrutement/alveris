@@ -129,6 +129,20 @@ nav{
 .macc-panel a{display:block;padding:10px 0 10px 14px;font-size:14px;color:var(--mid);border-bottom:1px solid var(--light2);}
 .macc-panel a.dd-hub-link{color:var(--gold2);font-weight:500;}
 
+/* ── Menu mobile allégé ── */
+.mobile-menu.open{background:#0a0a0a;padding:14px 28px 48px;}
+.mobile-menu a.mtop,.macc-header{border-bottom:none;color:#fff;font-size:25px;padding:9px 0;}
+.macc-arrow{color:var(--gold2,#c9a96e);font-size:11px;}
+.macc-panel{padding:2px 0 12px;}
+.macc-panel.open{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;}
+.macc-panel a{font-size:13px;color:rgba(255,255,255,.68);padding:7px 0;border-bottom:none;}
+.macc-panel a:last-child,.macc-panel a.dd-hub-link{grid-column:1/-1;color:var(--gold2,#c9a96e);font-weight:400;}
+.mm-secondary{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(201,169,110,.35);}
+.mm-secondary a{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.75);padding:6px 0;}
+.mm-cta{display:block;margin-top:26px;background:var(--gold2,#c9a96e);color:#0a0a0a;font-size:11px;letter-spacing:.16em;text-transform:uppercase;text-align:center;padding:16px;border-radius:2px;font-weight:500;}
+.mm-contact{display:flex;flex-direction:column;margin-top:22px;}
+.mm-contact a{font-size:13px;color:rgba(255,255,255,.55);padding:4px 0;}
+
 .breadcrumb{
   max-width:var(--container);margin:0 auto;
   padding:18px 40px 0;

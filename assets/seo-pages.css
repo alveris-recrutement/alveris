@@ -131,7 +131,7 @@ nav{
 
 /* ── Menu mobile allégé ── */
 .mobile-menu.open{background:#0a0a0a;padding:14px 28px 48px;}
-.mobile-menu a.mtop,.macc-header{border-bottom:none;color:#fff;font-size:25px;padding:9px 0;}
+.mobile-menu a.mtop,.macc-header{border-bottom:none;color:#fff;font-size:21px;padding:7px 0;}
 .macc-arrow{color:var(--gold2,#c9a96e);font-size:11px;}
 .macc-panel{padding:2px 0 12px;}
 .macc-panel.open{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;}

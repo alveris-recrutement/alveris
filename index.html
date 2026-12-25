@@ -249,6 +249,22 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;background:rgba(250,250,248,
 .founder-mini-link{display:inline-block;margin-top:.85rem;font-size:12px;font-weight:500;letter-spacing:.05em;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px;}
 /* Harmonisation visuelle des vignettes d'actualités (légère désaturation + voile chaud) */
 .actu-img-tone{filter:saturate(.85) sepia(.12) contrast(1.02);}
+
+/* ── Actualités, présentation éditoriale ── */
+.actu-item{display:block;text-decoration:none;color:inherit;padding:1.5rem 0 1.4rem;border-top:1px solid var(--light,#e6e2da);transition:border-color .3s;}
+.actu-item:hover{border-top-color:var(--gold,#c9a96e);}
+.actu-meta{font-size:9.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--gold,#c9a96e);margin-bottom:.7rem;}
+.actu-titre{font-family:var(--serif);font-size:1.35rem;font-weight:400;line-height:1.25;margin:0 0 .6rem;color:var(--black,#0a0a0a);transition:color .25s;}
+.actu-item:hover .actu-titre,.actu-row:hover .actu-titre{color:var(--gold2,#b8935a);}
+.actu-resume{font-size:12.5px;color:var(--mid,#666);line-height:1.65;margin:0 0 .8rem;}
+.actu-lire{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#c9a96e);font-weight:500;}
+.news-grid{display:block;}
+.actu-row{display:grid;grid-template-columns:220px 1fr;gap:2rem;padding:2rem 0;border:none;border-top:1px solid var(--light,#e6e2da);border-radius:0;text-decoration:none;color:inherit;transition:border-color .3s;background:none;}
+.actu-row:last-child{border-bottom:1px solid var(--light,#e6e2da);}
+.actu-row:hover{border-top-color:var(--gold,#c9a96e);}
+.actu-row .actu-titre{font-size:1.6rem;}
+.actu-date{font-size:11.5px;color:var(--mid2,#888);}
+@media(max-width:760px){.actu-row{grid-template-columns:1fr;gap:.6rem;padding:1.5rem 0;}.actu-row .actu-titre{font-size:1.3rem;}}
 .hero-right{background:var(--sand);display:flex;flex-direction:column;position:relative;overflow:hidden;}
 .hero-img{width:100%;height:55%;object-fit:cover;filter:grayscale(15%);}
 .hero-markets{padding:2rem;flex:1;}
@@ -271,6 +287,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;background:rgba(250,250,248,
 .section.bg-sand{background:var(--sand);}
 .section.bg-dark{background:var(--black);color:var(--white);}
 .slabel{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem;}
+
+/* ── Sections numérotées ── */
+body{counter-reset:alvsec;}
+.slabel{counter-increment:alvsec;display:flex;align-items:center;gap:.9rem;}
+.slabel::before{content:counter(alvsec,decimal-leading-zero);font-size:10px;letter-spacing:.1em;color:var(--gold,#c9a96e);opacity:.9;}
+.slabel::after{content:'';flex:0 0 28px;height:1px;background:var(--gold,#c9a96e);opacity:.5;order:-1;display:none;}
 .slabel.light{color:rgba(201,169,110,.7);}
 .stitle{font-family:var(--serif);font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:300;line-height:1.15;margin-bottom:1.25rem;}
 .stitle em{font-style:italic;}
@@ -292,6 +314,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;background:rgba(250,250,248,
   display:flex;
   flex-direction:column;
 }
+.scard-cta{background:#0a0a0a;color:#fff;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;border-top:3px solid var(--gold);}
+.scard-cta:hover{background:#111;}
+.scard-cta-k{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;}
+.scard-cta-t{font-family:var(--serif);font-size:1.35rem;font-weight:300;line-height:1.3;color:#fff;margin-bottom:1.5rem;}
+.scard-cta-a{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:500;}
 .scard::before{
   content:'';
   position:absolute;
@@ -521,6 +548,21 @@ footer{padding:3rem 4rem;border-top:1px solid var(--light);background:var(--sand
 .foot-socials{display:flex;gap:.75rem;justify-content:flex-end;margin-bottom:.75rem;}
 .foot-social{width:32px;height:32px;border:1px solid var(--light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--mid);transition:all .2s;}
 .foot-social:hover{background:var(--black);color:var(--white);border-color:var(--black);}
+
+/* ── Pied de page sombre ── */
+footer{background:#0a0a0a !important;border-top:1px solid rgba(201,169,110,.3) !important;color:rgba(255,255,255,.7);}
+footer .foot-name{color:#fff;}
+footer .foot-col-title{color:var(--gold,#c9a96e);opacity:.9;}
+footer .foot-col a{color:rgba(255,255,255,.6);}
+footer .foot-col a:hover{color:#fff;}
+footer .foot-copy,footer .foot-right{color:rgba(255,255,255,.45);}
+footer .foot-right a{color:rgba(255,255,255,.6);}
+footer .foot-social{border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.7);}
+footer .foot-social:hover{background:var(--gold,#c9a96e);border-color:var(--gold,#c9a96e);color:#0a0a0a;}
+.foot-logo{flex-direction:column;align-items:flex-start !important;}
+.foot-brand{display:flex;align-items:center;gap:10px;}
+.foot-claim{font-family:var(--serif);font-size:1.05rem;font-weight:300;line-height:1.5;color:rgba(255,255,255,.72);max-width:240px;margin-top:1rem;}
+.foot-claim em{font-style:italic;color:var(--gold,#c9a96e);}
 
 /* ── RESPONSIVE ── */
 
@@ -812,10 +854,10 @@ footer{padding:3rem 4rem;border-top:1px solid var(--light);background:var(--sand
 .mobile-menu .mm-contact a{font-family:var(--sans,inherit);font-size:13px;color:rgba(255,255,255,.55);padding:.25rem 0;min-height:0;}
 </style>
   <!-- Open Graph — aperçu lien smartphone -->
-  <meta property="og:image" content="https://alveris.fr/assets/img/hero-accueil.jpg">
-  <meta property="og:image:width" content="1600">
-  <meta property="og:image:height" content="900">
-  <meta name="twitter:image" content="https://alveris.fr/assets/img/hero-accueil.jpg">
+  <meta property="og:image" content="https://alveris.fr/assets/img/og-alveris.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://alveris.fr/assets/img/og-alveris.jpg">
   <!-- Favicon Alveris (logo officiel) -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
@@ -1142,6 +1184,12 @@ footer{padding:3rem 4rem;border-top:1px solid var(--light);background:var(--sand
         <span class="scard-arrow" data-fr="Découvrir →" data-en="Discover →">Découvrir →</span>
       </div>
 
+      <div class="scard scard-cta" onclick="go('contact')" role="link" tabindex="0">
+        <div class="scard-cta-k" data-fr="Un besoin précis ?" data-en="A specific need?">Un besoin précis ?</div>
+        <div class="scard-cta-t" data-fr="Chaque recherche commence par un échange de trente minutes avec la fondatrice, sans engagement." data-en="Every search starts with a thirty-minute conversation with the founder, with no commitment.">Chaque recherche commence par un échange de trente minutes avec la fondatrice, sans engagement.</div>
+        <span class="scard-cta-a" data-fr="Déposer un besoin →" data-en="Submit a brief →">Déposer un besoin →</span>
+      </div>
+
     </div>
     </section>
 
@@ -1200,32 +1248,23 @@ footer{padding:3rem 4rem;border-top:1px solid var(--light);background:var(--sand
     <h2 class="stitle"><em>Actualités RH</em> &amp; Industrie</h2>
     <div id="actu-home-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem;">
 <!-- ACTUS-AUTO:ACCUEIL:DEBUT (bloc généré automatiquement, ne pas modifier à la main) -->
-  <a href="/actualites/daf-industrie-trois-profils-pme-confondent.html" style="display:block;text-decoration:none;color:inherit;border:1px solid var(--light);border-radius:4px;overflow:hidden;background:var(--white);transition:border-color .2s,box-shadow .2s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 4px 16px rgba(0,0,0,.07)'" onmouseout="this.style.borderColor='var(--light)';this.style.boxShadow='none'">
-    <img alt="Deux dirigeants travaillant sur des comptes et des prévisions" src="/assets/img/hero-daf-trois-profils.jpg" width="800" height="160" loading="lazy" class="actu-img-tone" style="width:100%;height:160px;object-fit:cover;display:block;">
-    <div style="padding:1.25rem;">
-      <div style="font-size:9px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem;">Direction financière · Décembre 2026</div>
-      <h3 style="font-family:var(--serif);font-size:1rem;font-weight:400;margin:0 0 .5rem;line-height:1.35;">DAF dans l'industrie : les trois profils que les PME confondent</h3>
-      <div style="font-size:11px;color:var(--mid);line-height:1.6;">Contrôleur de gestion promu, DAF de filiale ou DAF de PME indépendante : trois métiers différents sous un même titre. Lequel votre entreprise doit-elle recruter ?</div>
-      <div style="font-size:10px;color:var(--gold);margin-top:.75rem;font-weight:500;">Lire l'article →</div>
-    </div>
+  <a class="actu-item" href="/actualites/daf-industrie-trois-profils-pme-confondent.html">
+    <div class="actu-meta">Direction financière · Décembre 2026</div>
+    <h3 class="actu-titre">DAF dans l'industrie : les trois profils que les PME confondent</h3>
+    <p class="actu-resume">Contrôleur de gestion promu, DAF de filiale ou DAF de PME indépendante : trois métiers différents sous un même titre. Lequel votre entreprise doit-elle recruter ?</p>
+    <span class="actu-lire">Lire l'article →</span>
   </a>
-  <a href="/actualites/directeur-site-agroalimentaire-recrutement.html" style="display:block;text-decoration:none;color:inherit;border:1px solid var(--light);border-radius:4px;overflow:hidden;background:var(--white);transition:border-color .2s,box-shadow .2s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 4px 16px rgba(0,0,0,.07)'" onmouseout="this.style.borderColor='var(--light)';this.style.boxShadow='none'">
-    <img alt="Ligne de conditionnement dans une usine agroalimentaire" src="/assets/img/hero-agro-directeur-site.jpg" width="800" height="160" loading="lazy" class="actu-img-tone" style="width:100%;height:160px;object-fit:cover;display:block;">
-    <div style="padding:1.25rem;">
-      <div style="font-size:9px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem;">Agroalimentaire · Novembre 2026</div>
-      <h3 style="font-family:var(--serif);font-size:1rem;font-weight:400;margin:0 0 .5rem;line-height:1.35;">Directeur de site agroalimentaire : les trois points sur lesquels se joue le recrutement</h3>
-      <div style="font-size:11px;color:var(--mid);line-height:1.6;">Hygiène, volumes, social : les trois terrains sur lesquels un directeur de site agroalimentaire fait la différence, et comment les évaluer avant de recruter.</div>
-      <div style="font-size:10px;color:var(--gold);margin-top:.75rem;font-weight:500;">Lire l'article →</div>
-    </div>
+  <a class="actu-item" href="/actualites/directeur-site-agroalimentaire-recrutement.html">
+    <div class="actu-meta">Agroalimentaire · Novembre 2026</div>
+    <h3 class="actu-titre">Directeur de site agroalimentaire : les trois points sur lesquels se joue le recrutement</h3>
+    <p class="actu-resume">Hygiène, volumes, social : les trois terrains sur lesquels un directeur de site agroalimentaire fait la différence, et comment les évaluer avant de recruter.</p>
+    <span class="actu-lire">Lire l'article →</span>
   </a>
-  <a href="/actualites/chasse-de-tete-ingenieurs-industriels.html" style="display:block;text-decoration:none;color:inherit;border:1px solid var(--light);border-radius:4px;overflow:hidden;background:var(--white);transition:border-color .2s,box-shadow .2s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 4px 16px rgba(0,0,0,.07)'" onmouseout="this.style.borderColor='var(--light)';this.style.boxShadow='none'">
-    <img alt="Atelier d'usinage et de production industrielle" src="/assets/img/hero-plasturgie-decolletage.jpg" width="800" height="160" loading="lazy" class="actu-img-tone" style="width:100%;height:160px;object-fit:cover;display:block;">
-    <div style="padding:1.25rem;">
-      <div style="font-size:9px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem;">Chasse de tête · Méthode · Octobre 2026</div>
-      <h3 style="font-family:var(--serif);font-size:1rem;font-weight:400;margin:0 0 .5rem;line-height:1.35;">Chasse de tête d'ingénieurs industriels : comment ça fonctionne</h3>
-      <div style="font-size:11px;color:var(--mid);line-height:1.6;">Les meilleurs ingénieurs ne cherchent pas d'emploi. Comment se déroule une chasse de tête dans l'industrie, de la cartographie à l'intégration.</div>
-      <div style="font-size:10px;color:var(--gold);margin-top:.75rem;font-weight:500;">Lire l'article →</div>
-    </div>
+  <a class="actu-item" href="/actualites/chasse-de-tete-ingenieurs-industriels.html">
+    <div class="actu-meta">Chasse de tête · Méthode · Octobre 2026</div>
+    <h3 class="actu-titre">Chasse de tête d'ingénieurs industriels : comment ça fonctionne</h3>
+    <p class="actu-resume">Les meilleurs ingénieurs ne cherchent pas d'emploi. Comment se déroule une chasse de tête dans l'industrie, de la cartographie à l'intégration.</p>
+    <span class="actu-lire">Lire l'article →</span>
   </a>
 <!-- ACTUS-AUTO:ACCUEIL:FIN -->
 </div>
@@ -1276,9 +1315,9 @@ footer{padding:3rem 4rem;border-top:1px solid var(--light);background:var(--sand
 
 <!-- ═══════ FOOTER ═══════ -->
 <footer>
-  <div class="foot-logo">
+  <div class="foot-logo"><div class="foot-brand">
     <svg width="28" height="28" viewBox="0 0 80 80"><rect width="80" height="80" fill="#0c0c0c"/><line x1="18" y1="64" x2="62" y2="16" stroke="#c8a96d" stroke-width="5" stroke-linecap="round"/><polygon points="62,16 48,22 56,30" fill="#c8a96d"/><line x1="18" y1="64" x2="34" y2="34" stroke="#c8a96d" stroke-width="5" stroke-linecap="round"/><line x1="62" y1="16" x2="34" y2="34" stroke="#c8a96d" stroke-width="2" stroke-linecap="round" opacity="0.35"/></svg>
-    <span class="foot-name">ALVERIS</span>
+    <span class="foot-name">ALVERIS</span></div><p class="foot-claim">Peu de profils, <em>les bons.</em> Recherche directe et confidentielle de dirigeants pour l'industrie.</p>
   </div>
   <div class="foot-links-wrap">
     <div class="foot-col">
@@ -1527,5 +1566,6 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>
 <script src="/assets/tracking-config.js"></script>
 <script src="/assets/cookie-consent.js"></script>
+<script src="/assets/motion.js" defer></script>
 </body>
 </html>

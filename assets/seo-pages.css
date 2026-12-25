@@ -434,3 +434,64 @@ footer{
 .presse-media{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;margin:.25rem 0 .5rem;}
 .presse-text{font-size:.98rem;line-height:1.6;color:var(--mid,#444);margin:0 0 .75rem;}
 .presse-card .founder-mini-link{display:inline-block;margin-top:.5rem;font-size:12px;font-weight:500;letter-spacing:.05em;color:var(--gold,#b08d57);text-decoration:none;border-bottom:1px solid var(--gold,#b08d57);padding-bottom:2px;}
+
+/* ── Bandeaux typographiques ── */
+.sector-hero{height:auto;min-height:0;margin-top:0;padding:clamp(56px,9vw,120px) 0 clamp(44px,6vw,80px);
+  background:radial-gradient(1100px 500px at 88% 0%,rgba(201,169,110,.10),transparent 60%),radial-gradient(800px 400px at 5% 100%,rgba(201,169,110,.05),transparent 60%),#0a0a0a;}
+.sector-hero>img{display:none;}
+.sector-hero-overlay{position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;opacity:.22;mix-blend-mode:screen;
+  background:repeating-linear-gradient(92deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(88deg,rgba(255,255,255,.03) 0 1px,transparent 1px 7px);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 70%,transparent 100%);}
+.sector-hero-content{position:relative;bottom:auto;padding:0 40px 0 72px;}
+.sector-hero-content::before{content:'';position:absolute;left:40px;top:6px;bottom:6px;width:1px;background:linear-gradient(180deg,transparent,var(--gold) 15%,var(--gold) 85%,transparent);opacity:.75;}
+.sector-badge{border:none;padding:0;background:none;font-size:11px;letter-spacing:.22em;margin-bottom:16px;border-radius:0;}
+.sector-hero-title{max-width:900px;}
+.sector-hero-sub{color:rgba(255,255,255,.62);max-width:560px;}
+
+
+/* ── Bandeaux typographiques : écrans étroits (prime sur les règles plus haut) ── */
+@media(max-width:900px){
+  .sector-hero{height:auto;min-height:0;margin-top:0;padding:44px 0 36px;}
+  .sector-hero-content{position:relative;padding:0 20px 0 40px;}
+  .sector-hero-content::before{left:20px;}
+  .sector-hero-sub{display:block;font-size:13px;}
+  .sector-badge{font-size:10px;padding:0;margin-bottom:12px;}
+  .sector-hero-title br{display:none;}
+}
+
+/* ── Actualités, présentation éditoriale ── */
+.actu-item{display:block;text-decoration:none;color:inherit;padding:1.5rem 0 1.4rem;border-top:1px solid var(--light,#e6e2da);transition:border-color .3s;}
+.actu-item:hover{border-top-color:var(--gold,#c9a96e);}
+.actu-meta{font-size:9.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--gold,#c9a96e);margin-bottom:.7rem;}
+.actu-titre{font-family:var(--serif);font-size:1.35rem;font-weight:400;line-height:1.25;margin:0 0 .6rem;color:var(--black,#0a0a0a);transition:color .25s;}
+.actu-item:hover .actu-titre,.actu-row:hover .actu-titre{color:var(--gold2,#b8935a);}
+.actu-resume{font-size:12.5px;color:var(--mid,#666);line-height:1.65;margin:0 0 .8rem;}
+.actu-lire{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#c9a96e);font-weight:500;}
+.news-grid{display:block;}
+.actu-row{display:grid;grid-template-columns:220px 1fr;gap:2rem;padding:2rem 0;border:none;border-top:1px solid var(--light,#e6e2da);border-radius:0;text-decoration:none;color:inherit;transition:border-color .3s;background:none;}
+.actu-row:last-child{border-bottom:1px solid var(--light,#e6e2da);}
+.actu-row:hover{border-top-color:var(--gold,#c9a96e);}
+.actu-row .actu-titre{font-size:1.6rem;}
+.actu-date{font-size:11.5px;color:var(--mid2,#888);}
+@media(max-width:760px){.actu-row{grid-template-columns:1fr;gap:.6rem;padding:1.5rem 0;}.actu-row .actu-titre{font-size:1.3rem;}}
+
+/* ── Sections numérotées ── */
+body{counter-reset:alvsec;}
+.slabel{counter-increment:alvsec;display:flex;align-items:center;gap:.9rem;}
+.slabel::before{content:counter(alvsec,decimal-leading-zero);font-size:10px;letter-spacing:.1em;color:var(--gold,#c9a96e);opacity:.9;}
+.slabel::after{content:'';flex:0 0 28px;height:1px;background:var(--gold,#c9a96e);opacity:.5;order:-1;display:none;}
+
+/* ── Pied de page sombre ── */
+footer{background:#0a0a0a !important;border-top:1px solid rgba(201,169,110,.3) !important;color:rgba(255,255,255,.7);}
+footer .foot-name{color:#fff;}
+footer .foot-col-title{color:var(--gold,#c9a96e);opacity:.9;}
+footer .foot-col a{color:rgba(255,255,255,.6);}
+footer .foot-col a:hover{color:#fff;}
+footer .foot-copy,footer .foot-right{color:rgba(255,255,255,.45);}
+footer .foot-right a{color:rgba(255,255,255,.6);}
+footer .foot-social{border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.7);}
+footer .foot-social:hover{background:var(--gold,#c9a96e);border-color:var(--gold,#c9a96e);color:#0a0a0a;}
+.foot-logo{flex-direction:column;align-items:flex-start !important;}
+.foot-brand{display:flex;align-items:center;gap:10px;}
+.foot-claim{font-family:var(--serif);font-size:1.05rem;font-weight:300;line-height:1.5;color:rgba(255,255,255,.72);max-width:240px;margin-top:1rem;}
+.foot-claim em{font-style:italic;color:var(--gold,#c9a96e);}

@@ -771,6 +771,30 @@ footer{padding:3rem 4rem;border-top:1px solid var(--light);background:var(--sand
 .presse-card{max-width:760px;margin:0 auto;padding:1.75rem 2rem;border:1px solid var(--line,#e6e2da);border-left:4px solid var(--gold,#b08d57);background:#fff;}
 .presse-media{font-family:Georgia,serif;font-size:1.5rem;margin:.25rem 0 .5rem;letter-spacing:.01em;}
 .presse-text{font-size:.98rem;line-height:1.6;color:var(--mid,#444);margin:0 0 .75rem;}
+
+/* ── Accueil typographique (essai) ── */
+.hero-premium{height:88vh;min-height:560px;background:#0a0a0a;}
+.hp-bg-typo{background:
+  radial-gradient(1200px 600px at 85% 10%,rgba(201,169,110,.10),transparent 60%),
+  radial-gradient(900px 500px at 10% 100%,rgba(201,169,110,.06),transparent 60%),
+  linear-gradient(180deg,#0c0c0c 0%,#0a0a0a 100%);}
+.hp-grain{position:absolute;inset:0;opacity:.22;mix-blend-mode:screen;background:
+  repeating-linear-gradient(92deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px),
+  repeating-linear-gradient(88deg,rgba(255,255,255,.03) 0 1px,transparent 1px 7px);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 70%,transparent 100%);}
+.hp-rule{position:absolute;left:5vw;top:18%;width:1px;height:64%;background:linear-gradient(180deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent);opacity:.7;}
+.hp-slide .hp-content{bottom:auto;top:50%;transform:translateY(-50%);padding:0 5vw 0 calc(5vw + 3rem);max-width:980px;}
+.hp-eyebrow{margin-bottom:1.25rem;}
+.hp-sub{margin-bottom:2rem;}
+.hp-title{font-size:clamp(2.6rem,4.6vw,4.4rem);max-width:820px;}
+.hp-sub{color:rgba(255,255,255,.62);}
+@media(max-width:960px){
+  .hero-premium{height:auto;min-height:0;padding:4.5rem 0 4rem;}
+  .hp-slide{position:relative;}
+  .hp-slide .hp-content{position:relative;top:auto;transform:none;padding:0 1.5rem 0 2.5rem;}
+  .hp-rule{left:1.25rem;top:12%;height:76%;}
+  .hp-scroll-hint{display:none;}
+}
 </style>
   <!-- Open Graph — aperçu lien smartphone -->
   <meta property="og:image" content="https://alveris.fr/assets/img/hero-accueil.jpg">
@@ -967,9 +991,9 @@ footer{padding:3rem 4rem;border-top:1px solid var(--light);background:var(--sand
   <!-- BANDEAU FIXE — plus de carrousel -->
   <div class="hero-premium" id="hero-premium">
     <div class="hp-slide active" id="hp-0">
-      <div class="hp-bg">
-        <img src="/assets/img/hero-accueil.webp" alt="Inspection qualité sur un site de production industrielle" loading="eager" width="1920" height="1080">
-        <div class="hp-overlay"></div>
+      <div class="hp-bg hp-bg-typo" aria-hidden="true">
+        <div class="hp-grain"></div>
+        <div class="hp-rule"></div>
       </div>
       <div class="hp-content">
         <div class="hp-eyebrow">Executive Search · Industrie &amp; Ingénierie · France</div>

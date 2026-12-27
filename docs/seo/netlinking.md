@@ -87,7 +87,7 @@ L'adhésion donne souvent une fiche membre avec lien, et l'accès à des événe
 > Bien cordialement,
 > Aurélie Stefanowski
 > Fondatrice, Alveris
-> contact@alveris.fr · +33 7 63 03 21 83
+> contact@alveris.fr · +33 4 82 53 00 75
 
 ### Modèle B : demande de référencement en annuaire
 
@@ -104,7 +104,7 @@ L'adhésion donne souvent une fiche membre avec lien, et l'accès à des événe
 > - SIRET : [à compléter]
 > - Adresse : 351 avenue Georges Clémenceau, 83250 La Londe-les-Maures
 > - Site : https://alveris.fr/
-> - Contact : contact@alveris.fr · +33 7 63 03 21 83
+> - Contact : contact@alveris.fr · +33 4 82 53 00 75
 > - Description courte : Cabinet d'executive search industrie. Recrutement de dirigeants et cadres industriels par approche directe.
 >
 > Bien cordialement,
@@ -119,7 +119,7 @@ Rien n'a été créé ni modifié. À faire vous-même, avec le compte Google qu
 3. Nom de l'établissement : **Alveris** (sans mots-clés ajoutés : c'est contraire aux règles de Google et peut entraîner une suspension).
 4. Catégorie principale : « Cabinet de recrutement ». Catégories secondaires possibles : « Conseil en ressources humaines ».
 5. Adresse : si vous ne recevez pas de clients à La Londe-les-Maures, choisir **établissement de services sans adresse visible** et définir une **zone desservie** (Auvergne-Rhône-Alpes, Provence-Alpes-Côte d'Azur, Grand Est, Île-de-France, ou France).
-6. Téléphone : +33 7 63 03 21 83 ; site : https://alveris.fr/ ; horaires réels.
+6. Téléphone : +33 4 82 53 00 75 ; site : https://alveris.fr/ ; horaires réels.
 7. Vérifier la fiche selon la méthode proposée par Google (vidéo, téléphone, courrier ou e-mail).
 8. Compléter : description (750 caractères maximum, reprise de la présentation du site sans promesse de délai), logo, photo de la fondatrice, services (executive search, chasse de tête, recrutement de cadres industriels, management de transition).
 9. Publier régulièrement un « post » renvoyant vers les nouveaux articles.

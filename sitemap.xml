@@ -3,7 +3,7 @@
 xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://alveris.fr/</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1.0</priority>
 <xhtml:link rel="alternate" hreflang="fr" href="https://alveris.fr/"/>
@@ -89,7 +89,7 @@ xmlns:xhtml="http://www.w3.org/1999/xhtml">
 </url>
 <url>
 <loc>https://alveris.fr/chasseur-de-tete-industrie.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
 <xhtml:link rel="alternate" hreflang="fr" href="https://alveris.fr/chasseur-de-tete-industrie.html"/>
@@ -98,7 +98,7 @@ xmlns:xhtml="http://www.w3.org/1999/xhtml">
 </url>
 <url>
 <loc>https://alveris.fr/expertises-industrie.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -122,13 +122,13 @@ xmlns:xhtml="http://www.w3.org/1999/xhtml">
 </url>
 <url>
 <loc>https://alveris.fr/postes-industrie.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://alveris.fr/recrutement-cadres-industriels.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
 </url>
@@ -140,13 +140,13 @@ xmlns:xhtml="http://www.w3.org/1999/xhtml">
 </url>
 <url>
 <loc>https://alveris.fr/recrutement-directeur-general-industrie.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://alveris.fr/recrutement-directeur-industriel.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -164,7 +164,7 @@ xmlns:xhtml="http://www.w3.org/1999/xhtml">
 </url>
 <url>
 <loc>https://alveris.fr/recrutement-directeur-usine-industrie.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
 </url>
@@ -200,7 +200,7 @@ xmlns:xhtml="http://www.w3.org/1999/xhtml">
 </url>
 <url>
 <loc>https://alveris.fr/pourquoi-alveris.html</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -266,7 +266,7 @@ xmlns:xhtml="http://www.w3.org/1999/xhtml">
 </url>
 <url>
 <loc>https://alveris.fr/actualites/</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-31</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
